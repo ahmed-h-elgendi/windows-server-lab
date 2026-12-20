@@ -1,4 +1,4 @@
-# Windows Server Lab — Active Directory for a 17-User Domain (MCSA)
+# Windows Server Lab: Active Directory for a 17-User Domain (MCSA)
 
 Graded MCSA project from the IT Gate Academy infrastructure track: a small company domain built on Windows Server 2019 in VMware Workstation, with Windows 10 clients deployed over the network and managed by Group Policy.
 
